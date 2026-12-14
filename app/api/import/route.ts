@@ -4,13 +4,13 @@ const blocked = /^(localhost|127\.|0\.|10\.|192\.168\.|169\.254\.|172\.(1[6-9]|2
 // herkese açık örnek videoları normal bir Xtream hesabıymış gibi sunan sabit demo
 // hesap. server=".../demo", kullanıcı="demo", şifre="demo" girildiğinde devreye girer.
 const DEMO_LIVE = [
-  { stream_id: 1, name: "StreamLiveX News", category_id: "1", stream_icon: "", container_extension: "ts", epg_channel_id: "" },
+  { stream_id: 1, name: "StreamLiveX News", category_id: "1", stream_icon: "", container_extension: "m3u8", epg_channel_id: "" },
   { stream_id: 2, name: "Nature Live", category_id: "2", stream_icon: "", container_extension: "m3u8", epg_channel_id: "" },
 ];
 const DEMO_LIVE_CATEGORIES = [{ category_id: "1", category_name: "Haber" }, { category_id: "2", category_name: "Belgesel" }];
 const DEMO_VOD = [
-  { stream_id: 101, name: "Aurora", category_id: "10", stream_icon: "", container_extension: "mp4", rating: "8.7", year: "2026" },
-  { stream_id: 102, name: "Büyük Kaçış", category_id: "11", stream_icon: "", container_extension: "mp4", rating: "8.2", year: "2025" },
+  { stream_id: 101, name: "Aurora", category_id: "10", stream_icon: "", container_extension: "m3u8", rating: "8.7", year: "2026" },
+  { stream_id: 102, name: "Büyük Kaçış", category_id: "11", stream_icon: "", container_extension: "m3u8", rating: "8.2", year: "2025" },
 ];
 const DEMO_VOD_CATEGORIES = [{ category_id: "10", category_name: "Öne Çıkan Filmler" }, { category_id: "11", category_name: "Aksiyon Filmleri" }];
 const DEMO_SERIES = [
@@ -22,7 +22,7 @@ const DEMO_SERIES_INFO: Record<string, unknown> = {
   episodes: {
     "1": [
       { id: 301, title: "1. Bölüm", episode_num: 1, container_extension: "mp4", info: {} },
-      { id: 302, title: "2. Bölüm", episode_num: 2, container_extension: "mp4", info: {} },
+      { id: 302, title: "2. Bölüm", episode_num: 2, container_extension: "m3u8", info: {} },
     ],
   },
 };
