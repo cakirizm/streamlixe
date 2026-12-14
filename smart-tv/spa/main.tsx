@@ -9,6 +9,25 @@ import TvApp from "../tv-ui/TvApp";
 const API_BASE: string =
   (import.meta as any).env?.VITE_API_BASE?.replace(/\/$/, "") || "https://streamlivex.com";
 
+// Arayüz 1920x1080 için tasarlandı. 1280x720 grafik düzlemli TV'lerde (LG Full HD modelleri,
+// appinfo.json "resolution": "1280x720") window.innerWidth 1280 olur; bu durumda tasarım
+// tuvalini ekrana sığacak şekilde orantılı küçültürüz (bkz. tv-ui/tokens.css → html.tv-scaled).
+const DESIGN_W = 1920;
+const DESIGN_H = 1080;
+function fitToScreen() {
+  const scale = Math.min(window.innerWidth / DESIGN_W, window.innerHeight / DESIGN_H);
+  const root = document.documentElement;
+  if (scale > 0 && scale < 0.99) {
+    root.classList.add("tv-scaled");
+    root.style.setProperty("--tv-scale", String(scale));
+  } else {
+    root.classList.remove("tv-scaled");
+    root.style.removeProperty("--tv-scale");
+  }
+}
+fitToScreen();
+window.addEventListener("resize", fitToScreen);
+
 (window as any).__SLX_PROXY_ORIGIN__ = API_BASE;
 (window as any).__SLX_TV_DIRECT__ = true;
 

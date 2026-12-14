@@ -30,6 +30,16 @@ body {
 /* TV 1080p referans: 1920x1080. Ölçek gerekiyorsa root font-size ile ayarlanır. */
 :root { font-size: 16px; }
 
+/* 1280x720 grafik düzlemli TV'ler (LG Full HD modelleri, appinfo resolution 1280x720):
+   arayüz 1920x1080 tasarımıyla çizilir ve spa/main.tsx'in eklediği tv-scaled sınıfıyla
+   ekrana sığacak şekilde orantılı küçültülür. vh/vw birimleri tv.css'te --tv-vh/--tv-vw
+   değişkenlerinden okunur; küçültülmüş modda 1080/1920 piksellik tasarım tuvaline sabitlenir. */
+html.tv-scaled { --tv-vh: 10.8px; --tv-vw: 19.2px; background: var(--tv-bg); overflow: hidden; }
+html.tv-scaled body {
+  width: 1920px; height: 1080px;
+  transform: scale(var(--tv-scale, 1)); transform-origin: 0 0;
+}
+
 /* Odak halkası: TV'de görünür net bir çerçeve */
 .tv-focusable { outline: none; }
 .tv-focusable:focus-visible,

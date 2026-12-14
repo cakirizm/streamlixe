@@ -1,6 +1,6 @@
 /* StreamLiveX TV — bileşen stilleri (native TvRoot/TvSideMenu tasarımına göre) */
 
-.tv-shell { display: flex; height: 100vh; width: 100vw; background: var(--tv-bg); }
+.tv-shell { display: flex; height: calc(100 * var(--tv-vh, 1vh)); width: calc(100 * var(--tv-vw, 1vw)); background: var(--tv-bg); }
 [dir="rtl"] .tv-shell { flex-direction: row-reverse; }
 
 /* ---------- Sidebar (TvSideMenu) ---------- */
@@ -315,7 +315,7 @@
 
 /* ---------- Yükleme ekranı ---------- */
 .tv-loading {
-  height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+  height: calc(100 * var(--tv-vh, 1vh)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
   background: radial-gradient(circle at 50% 32%, #10233a, var(--tv-bg-deep) 60%); color: #fff;
 }
 .tv-loading-brand { display: flex; align-items: center; gap: 13px; margin-bottom: 8px; }
@@ -425,7 +425,7 @@
 .tv-player-utility { display: flex; justify-content: flex-end; gap: 5px; }
 
 .tv-player-panel {
-  position: absolute; top: 0; right: 0; bottom: 0; width: 390px; max-width: 92vw; z-index: 3;
+  position: absolute; top: 0; right: 0; bottom: 0; width: 390px; max-width: calc(92 * var(--tv-vw, 1vw)); z-index: 3;
   background: #111827F2; padding: 18px; display: flex; flex-direction: column; gap: 9px; overflow-y: auto;
 }
 .tv-player-panel.wide { width: 410px; }
@@ -447,10 +447,10 @@
 .tv-player-panel-list { display: flex; flex-direction: column; gap: 6px; max-height: 260px; overflow-y: auto; }
 
 /* ---------- Setup ekranı ---------- */
-.tv-setup { height: 100vh; width: 100vw; display: grid; place-items: center;
+.tv-setup { height: calc(100 * var(--tv-vh, 1vh)); width: calc(100 * var(--tv-vw, 1vw)); display: grid; place-items: center;
   background: radial-gradient(circle at 30% 20%, #10233a, var(--tv-bg-deep) 55%); }
 .tv-setup-card {
-  width: min(720px, 86vw);
+  width: min(720px, calc(86 * var(--tv-vw, 1vw)));
   background: rgba(10,16,24,.72);
   border: 1px solid var(--tv-card-border);
   border-radius: 18px;
@@ -494,12 +494,12 @@
 
 /* ---------- Kurulum (native TvSetupScreen: sol panel + sağ koyu kart) ---------- */
 .tv-setup2 {
-  height: 100vh; width: 100vw; display: grid; place-items: center;
+  height: calc(100 * var(--tv-vh, 1vh)); width: calc(100 * var(--tv-vw, 1vw)); display: grid; place-items: center;
   background: radial-gradient(circle at 25% 25%, #10233a, var(--tv-bg-deep) 60%);
 }
 .tv-setup2-row {
   display: flex; align-items: center; gap: 48px;
-  width: min(1360px, 90vw); padding: 0 24px;
+  width: min(1360px, calc(90 * var(--tv-vw, 1vw))); padding: 0 24px;
 }
 .tv-setup2-left { flex: 0.82; display: flex; flex-direction: column; gap: 12px; }
 .tv-setup2-brand { font-size: 46px; font-weight: 800; color: #fff; margin: 0; letter-spacing: .5px; }
@@ -534,7 +534,7 @@
 
 /* ---------- Profil seçimi (native TvProfileSelectScreen) ---------- */
 .tv-profiles {
-  height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 30px;
+  height: calc(100 * var(--tv-vh, 1vh)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 30px;
   background: var(--tv-bg);
 }
 .tv-profiles h1 { font-size: 40px; margin: 0; color: #fff; }
