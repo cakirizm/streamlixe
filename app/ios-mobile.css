@@ -287,6 +287,10 @@ html.streamlivex-ios .ios-category-sheet>div>button{min-width:0;min-height:48px;
 html.streamlivex-ios .ios-category-sheet>div>button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}html.streamlivex-ios .ios-category-sheet>div>button.active{border-color:rgba(168,85,247,.5);background:#7c3aed2e;color:#fff}html.streamlivex-ios .ios-category-sheet>div>button.active svg{flex:none;color:#c084fc}
 html.streamlivex-ios .details-page,html.streamlivex-ios .player-page{height:100dvh;overflow-y:auto;-webkit-overflow-scrolling:touch;animation:ios-screen-in .18s ease-out both}
 html.streamlivex-ios .details-page>header,html.streamlivex-ios .player-page>header{position:sticky;top:0;z-index:30}
+/* html/body never scroll on iOS, so full-page screens outside the app shell must be their own scroller;
+   otherwise the playlist form (and its submit button) is clipped below the fold and cannot be reached. */
+html.streamlivex-ios .setup-page,html.streamlivex-ios .profile-page,html.streamlivex-ios .exit-confirm-screen{height:100dvh;min-height:0;overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;touch-action:pan-y}
+html.streamlivex-ios .setup-page .setup-card{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
 @keyframes ios-fade-in{from{opacity:0}to{opacity:1}}@keyframes ios-sheet-up{from{transform:translateY(100%)}to{transform:none}}
 
 /* Real-device fixes: category drawer, focus chrome, downloads and compact profile language. */
