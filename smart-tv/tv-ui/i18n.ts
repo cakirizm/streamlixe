@@ -34,6 +34,15 @@ const S: Record<TvLang, Dict> = {
     language: "Dil", no_description: "Bu içerik için açıklama bulunamadı.",
     library_preparing: "Kütüphane arka planda hazırlanıyor…", people_movies: "Film ve Dizileri",
     search_hint: "Yüklenen içeriklerde ara", empty: "İçerik bulunamadı.", remove_playlist: "Oynatma listesini kaldır",
+    // kurulum ekranı (Setup.tsx)
+    tv_player: "TV Oynatıcı", setup_phone_head: "Telefonla bağlan", setup_xtream_head: "Xtream hesabını bağla",
+    setup_phone_desc: "QR kodu telefonunla okut. Telefon ve TV aynı Wi‑Fi / yerel ağda olmalı. Bilgiler doğrudan TV'ye aktarılır.", setup_xtream_desc: "Xtream Codes bilgilerini kumandayla manuel olarak gir.", qr_connect: "QR ile Bağlan",
+    qr_preparing: "QR kod hazırlanıyor…", qr_scan: "Telefonunla QR kodu okut · Aynı Wi‑Fi ağına bağlı ol", qr_paired: "Telefon eşleşti. Bağlanılıyor…",
+    qr_expired: "QR kodun süresi doldu.", qr_failed: "QR kod oluşturulamadı", retry: "Tekrar dene",
+    qr_alt: "Telefonla eşleştirme QR kodu", default_list_name: "Oynatma Listem", server_placeholder: "http://sunucu:port",
+    err_server: "Sunucu adresini gir.", err_server_scheme: "Sunucu adresi http:// veya https:// ile başlamalı.", err_username: "Kullanıcı adını gir.",
+    err_password: "Şifreyi gir.", err_no_live: "Hesap doğrulandı ancak canlı kanal bulunamadı.", err_xtream: "Xtream hesabına bağlanılamadı.",
+    xtream_connecting: "Xtream hesabına bağlanılıyor…", connect: "Bağlan",
   },
   en: {
     home: "Home", live: "Live TV", sports: "Sports", movies: "Movies", series: "Series",
@@ -56,6 +65,15 @@ const S: Record<TvLang, Dict> = {
     language: "Language", no_description: "No description is available for this title.",
     library_preparing: "Preparing your library in the background…", people_movies: "Movies & Series",
     search_hint: "Search loaded content", empty: "No content found.", remove_playlist: "Remove playlist",
+    // kurulum ekranı (Setup.tsx)
+    tv_player: "TV Player", setup_phone_head: "Connect with your phone", setup_xtream_head: "Connect your Xtream account",
+    setup_phone_desc: "Scan the QR code with your phone. Your phone and TV must be on the same Wi‑Fi / local network. Your details are sent straight to the TV.", setup_xtream_desc: "Enter your Xtream Codes details manually with the remote.", qr_connect: "Connect with QR",
+    qr_preparing: "Preparing QR code…", qr_scan: "Scan the QR code with your phone · Stay on the same Wi‑Fi network", qr_paired: "Phone paired. Connecting…",
+    qr_expired: "The QR code has expired.", qr_failed: "Couldn't create the QR code", retry: "Try again",
+    qr_alt: "QR code for phone pairing", default_list_name: "My Playlist", server_placeholder: "http://server:port",
+    err_server: "Enter the server address.", err_server_scheme: "The server address must start with http:// or https://.", err_username: "Enter the username.",
+    err_password: "Enter the password.", err_no_live: "Account verified, but no live channels were found.", err_xtream: "Couldn't connect to the Xtream account.",
+    xtream_connecting: "Connecting to the Xtream account…", connect: "Connect",
   },
   ar: {
     home: "الرئيسية", live: "التلفزيون المباشر", sports: "رياضة", movies: "أفلام", series: "مسلسلات",
@@ -78,6 +96,15 @@ const S: Record<TvLang, Dict> = {
     language: "اللغة", no_description: "لا يوجد وصف متاح لهذا المحتوى.",
     library_preparing: "جارٍ تجهيز مكتبتك في الخلفية…", people_movies: "الأفلام والمسلسلات",
     search_hint: "ابحث في المحتوى المحمّل", empty: "لم يتم العثور على محتوى.", remove_playlist: "إزالة قائمة التشغيل",
+    // kurulum ekranı (Setup.tsx)
+    tv_player: "مشغّل التلفزيون", setup_phone_head: "الاتصال عبر الهاتف", setup_xtream_head: "ربط حساب Xtream",
+    setup_phone_desc: "امسح رمز QR بهاتفك. يجب أن يكون الهاتف والتلفزيون على شبكة Wi‑Fi / شبكة محلية واحدة. تُنقل البيانات مباشرة إلى التلفزيون.", setup_xtream_desc: "أدخل بيانات Xtream Codes يدويًا باستخدام جهاز التحكم.", qr_connect: "الاتصال عبر QR",
+    qr_preparing: "جارٍ تجهيز رمز QR…", qr_scan: "امسح رمز QR بهاتفك · ابقَ على شبكة Wi‑Fi نفسها", qr_paired: "تم إقران الهاتف. جارٍ الاتصال…",
+    qr_expired: "انتهت صلاحية رمز QR.", qr_failed: "تعذّر إنشاء رمز QR", retry: "إعادة المحاولة",
+    qr_alt: "رمز QR لإقران الهاتف", default_list_name: "قائمتي", server_placeholder: "http://server:port",
+    err_server: "أدخل عنوان الخادم.", err_server_scheme: "يجب أن يبدأ عنوان الخادم بـ http:// أو https://.", err_username: "أدخل اسم المستخدم.",
+    err_password: "أدخل كلمة المرور.", err_no_live: "تم التحقق من الحساب، لكن لم يتم العثور على قنوات مباشرة.", err_xtream: "تعذّر الاتصال بحساب Xtream.",
+    xtream_connecting: "جارٍ الاتصال بحساب Xtream…", connect: "اتصال",
   },
   de: {
     home: "Start", live: "Live-TV", sports: "Sport", movies: "Filme", series: "Serien",
@@ -100,6 +127,15 @@ const S: Record<TvLang, Dict> = {
     language: "Sprache", no_description: "Für diesen Titel ist keine Beschreibung verfügbar.",
     library_preparing: "Bibliothek wird im Hintergrund vorbereitet…", people_movies: "Filme & Serien",
     search_hint: "Geladene Inhalte durchsuchen", empty: "Keine Inhalte gefunden.", remove_playlist: "Playlist entfernen",
+    // kurulum ekranı (Setup.tsx)
+    tv_player: "TV-Player", setup_phone_head: "Mit dem Handy verbinden", setup_xtream_head: "Xtream-Konto verbinden",
+    setup_phone_desc: "Scanne den QR-Code mit deinem Handy. Handy und TV müssen im selben WLAN / lokalen Netzwerk sein. Die Daten werden direkt an den TV übertragen.", setup_xtream_desc: "Gib deine Xtream-Codes-Daten manuell mit der Fernbedienung ein.", qr_connect: "Mit QR verbinden",
+    qr_preparing: "QR-Code wird vorbereitet…", qr_scan: "Scanne den QR-Code mit deinem Handy · Bleib im selben WLAN", qr_paired: "Handy gekoppelt. Verbindung wird hergestellt…",
+    qr_expired: "Der QR-Code ist abgelaufen.", qr_failed: "QR-Code konnte nicht erstellt werden", retry: "Erneut versuchen",
+    qr_alt: "QR-Code zur Handy-Kopplung", default_list_name: "Meine Playlist", server_placeholder: "http://server:port",
+    err_server: "Gib die Serveradresse ein.", err_server_scheme: "Die Serveradresse muss mit http:// oder https:// beginnen.", err_username: "Gib den Benutzernamen ein.",
+    err_password: "Gib das Passwort ein.", err_no_live: "Konto bestätigt, aber keine Live-Sender gefunden.", err_xtream: "Verbindung zum Xtream-Konto fehlgeschlagen.",
+    xtream_connecting: "Verbindung zum Xtream-Konto…", connect: "Verbinden",
   },
   fr: {
     home: "Accueil", live: "TV en direct", sports: "Sports", movies: "Films", series: "Séries",
@@ -122,6 +158,15 @@ const S: Record<TvLang, Dict> = {
     language: "Langue", no_description: "Aucune description n'est disponible pour ce titre.",
     library_preparing: "Préparation de votre bibliothèque en arrière-plan…", people_movies: "Films et séries",
     search_hint: "Rechercher dans le contenu chargé", empty: "Aucun contenu trouvé.", remove_playlist: "Supprimer la playlist",
+    // kurulum ekranı (Setup.tsx)
+    tv_player: "Lecteur TV", setup_phone_head: "Connexion avec le téléphone", setup_xtream_head: "Connecter votre compte Xtream",
+    setup_phone_desc: "Scannez le code QR avec votre téléphone. Le téléphone et la TV doivent être sur le même Wi‑Fi / réseau local. Les informations sont envoyées directement à la TV.", setup_xtream_desc: "Saisissez vos identifiants Xtream Codes manuellement avec la télécommande.", qr_connect: "Connexion par QR",
+    qr_preparing: "Préparation du code QR…", qr_scan: "Scannez le code QR avec votre téléphone · Restez sur le même Wi‑Fi", qr_paired: "Téléphone associé. Connexion…",
+    qr_expired: "Le code QR a expiré.", qr_failed: "Impossible de créer le code QR", retry: "Réessayer",
+    qr_alt: "Code QR d'association du téléphone", default_list_name: "Ma playlist", server_placeholder: "http://serveur:port",
+    err_server: "Saisissez l'adresse du serveur.", err_server_scheme: "L'adresse du serveur doit commencer par http:// ou https://.", err_username: "Saisissez le nom d'utilisateur.",
+    err_password: "Saisissez le mot de passe.", err_no_live: "Compte vérifié, mais aucune chaîne en direct trouvée.", err_xtream: "Impossible de se connecter au compte Xtream.",
+    xtream_connecting: "Connexion au compte Xtream…", connect: "Se connecter",
   },
   es: {
     home: "Inicio", live: "TV en vivo", sports: "Deportes", movies: "Películas", series: "Series",
@@ -144,6 +189,15 @@ const S: Record<TvLang, Dict> = {
     language: "Idioma", no_description: "No hay descripción disponible para este título.",
     library_preparing: "Preparando tu biblioteca en segundo plano…", people_movies: "Películas y series",
     search_hint: "Buscar en el contenido cargado", empty: "No se encontró contenido.", remove_playlist: "Eliminar lista",
+    // kurulum ekranı (Setup.tsx)
+    tv_player: "Reproductor de TV", setup_phone_head: "Conectar con el teléfono", setup_xtream_head: "Conectar tu cuenta Xtream",
+    setup_phone_desc: "Escanea el código QR con tu teléfono. El teléfono y la TV deben estar en la misma red Wi‑Fi / local. Los datos se envían directamente a la TV.", setup_xtream_desc: "Introduce tus datos de Xtream Codes manualmente con el mando.", qr_connect: "Conectar con QR",
+    qr_preparing: "Preparando el código QR…", qr_scan: "Escanea el código QR con tu teléfono · Mantente en la misma red Wi‑Fi", qr_paired: "Teléfono vinculado. Conectando…",
+    qr_expired: "El código QR ha caducado.", qr_failed: "No se pudo crear el código QR", retry: "Reintentar",
+    qr_alt: "Código QR para vincular el teléfono", default_list_name: "Mi lista", server_placeholder: "http://servidor:puerto",
+    err_server: "Introduce la dirección del servidor.", err_server_scheme: "La dirección del servidor debe empezar por http:// o https://.", err_username: "Introduce el usuario.",
+    err_password: "Introduce la contraseña.", err_no_live: "Cuenta verificada, pero no se encontraron canales en directo.", err_xtream: "No se pudo conectar a la cuenta Xtream.",
+    xtream_connecting: "Conectando a la cuenta Xtream…", connect: "Conectar",
   },
 };
 
