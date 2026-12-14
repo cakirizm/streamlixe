@@ -7,3 +7,13 @@ project 'StreamLiveX.xcodeproj'
 target 'StreamLiveX' do
   pod 'MobileVLCKit', '3.7.3'
 end
+
+# Xcode 27 rejects pod targets below iOS 15; MobileVLCKit's podspec still declares 9.0,
+# which fails the archive step. Align every pod with the app's own minimum.
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '17.0'
+    end
+  end
+end
